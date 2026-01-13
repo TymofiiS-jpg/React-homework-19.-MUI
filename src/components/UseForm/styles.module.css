@@ -1,0 +1,25 @@
+.wrapper {
+  width: 100%;
+}
+
+.field {
+  margin-bottom: 20px;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.error {
+  display: block;
+  margin-top: 4px;
+  color: #ff4d4f;
+  font-size: 12px;
+}
+
+.card {
+  margin-top: 24px;
+  border-radius: 12px;
+}
